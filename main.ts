@@ -2,15 +2,16 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // Sincerely Not Sorry: A Housecat's One-Line Apology.
-// Setup: the cat opens with an anti-apology — "I apologise for nothing" —
-// so the sentence is an apology in form and pure defiance in content.
-// Reversal: the keyboard, not the cat, drank the coffee; the spill becomes
-// a favour the cat did for 104 thirsty keys. The absurdity stays countable
-// (all 104 keys), the kicker is 5 words ("it has never typed happier"),
-// and nothing after it explains the joke. Shell borrowed from past
-// winners: one dense sentence, one specific failure + one fresh metaphor,
-// in the cat's own voice throughout. Entry text is 109 characters,
-// inside the 1-200 gate (54.5% of the cap).
+// Beat 1 (voice + premise): the cat opens with an anti-apology —
+// "I apologise for nothing" — apology in form, pure defiance in content.
+// Beat 2 (reversal + specificity): the keyboard, not the cat, drank the
+// coffee; the spill becomes a favour done for 104 thirsty keys. Absurdity
+// stays countable (all 104 keys) so the image lands instead of drifting.
+// Beat 3 (kicker + restraint): 5-word close ("it has never typed happier"),
+// and nothing after it explains the joke. Shell borrowed from past winners:
+// one dense sentence, one specific failure + one fresh metaphor, in the
+// cat's own voice throughout. Entry text is 109 characters, inside the
+// 1-200 gate (54.5% of the cap).
 const line =
   "I apologise for nothing: your keyboard drank the coffee itself, all 104 keys, and it has never typed happier.";
 
